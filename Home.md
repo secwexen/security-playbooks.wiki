@@ -31,17 +31,6 @@ To begin:
 2. Explore the `playbooks/`, `detection-rules/`, and `labs/` directories  
 3. Follow the guides in this Wiki for deeper understanding  
 
-## Repository Structure
-
-```
-/playbooks/              → MITRE ATT&CK–based playbooks
-/detection-rules/        → Sigma, YARA, Suricata rules
-/labs/                   → Hands-on IR & hunting labs
-/docs/                   → Additional documentation
-/tools/                  → Helper scripts & utilities
-/examples/               → Sample logs, datasets, scenarios
-```
-
 Each folder includes its own README for quick navigation.
 
 ## MITRE ATT&CK Mapping Guide
