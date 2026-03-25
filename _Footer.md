@@ -1,4 +1,4 @@
-**Copyright © 2026 secwexen. SECURITY-PLAYBOOKS is licensed under the MIT License.**
+**Copyright © 2026 secwexen. security-playbooks is licensed under the MIT License.**
 
 Maintained by **[secwexen](https://github.com/secwexen)**.  
 Source code, issue tracking, and discussions are available in the main repository: **https://github.com/secwexen/security-playbooks**
