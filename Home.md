@@ -1,6 +1,7 @@
-# Security Playbooks Documentation
+# Security Playbooks
 
-Welcome to the official documentation for **Security Playbooks**, a comprehensive collection of cybersecurity playbooks, MITRE ATT&CK–based attack scenarios, detection rules, threat‑hunting workflows, and hands‑on incident‑response labs.
+**Security Playbooks** is an open‑source, high‑quality cybersecurity repository featuring **MITRE ATT&CK attack simulations**, **detection engineering rules** (Sigma, YARA, Suricata), **incident response labs**, **log analysis workflows**, and **threat‑hunting playbooks**.  
+This project is designed for SOC analysts, blue teamers, threat hunters, and cybersecurity professionals who want to build real-world skills.
 
 This Wiki provides detailed guidance for using, contributing to, and extending the repository.
 
