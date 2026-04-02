@@ -5,6 +5,22 @@ This project is designed for SOC analysts, blue teamers, threat hunters, and cyb
 
 This Wiki provides detailed guidance for using, contributing to, and extending the repository.
 
+## About
+
+Security Playbooks is an open-source, educational, and portfolio-focused repository designed for cybersecurity professionals.
+
+It focuses on delivering realistic, MITRE ATT&CK–aligned attack scenarios, detection engineering content, and hands-on labs to help users build practical skills in threat hunting, incident response, and adversary simulation within controlled environments.
+
+The project aims to bridge the gap between theoretical knowledge and real-world security operations by providing structured, reproducible, and practical cybersecurity workflows.
+
+## Features
+
+- **Detection Rules** – Ready-to-use Sigma, YARA, and Suricata rules for threat detection  
+- **Attack Scenarios** – MITRE ATT&CK–based simulations (phishing, malware, lateral movement)  
+- **Hands-on Labs** – Practical exercises with PoC scripts for controlled environments  
+- **Log Analysis Examples** – Sample logs, outputs, and visual artifacts  
+- **Documentation & Tools** – Quick Start guides, architecture docs, and helper scripts
+
 ## Contents
 
 - **Getting Started**
