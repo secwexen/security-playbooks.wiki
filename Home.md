@@ -18,16 +18,6 @@ By integrating attack simulations with detection engineering and incident respon
 - **Log Analysis Examples** – Sample logs, outputs, and visual artifacts  
 - **Documentation & Tools** – Quick Start guides, architecture docs, and helper scripts
 
-## Contents
-
-- **Getting Started**
-- **Repository Structure**
-- **MITRE ATT&CK Mapping Guide**
-- **Detection Rules (Sigma, YARA, Suricata)**
-- **Threat Hunting Playbooks**
-- **Incident Response Labs**
-- **Contribution Guide**
-
 ## Getting Started
 
 Security Playbooks is designed for:
@@ -46,17 +36,6 @@ To begin:
 3. Follow the guides in this Wiki for deeper understanding  
 
 Each folder includes its own README for quick navigation.
-
-## MITRE ATT&CK Mapping Guide
-
-All playbooks and detection rules follow the MITRE ATT&CK framework.
-
-This section explains:
-
-- How techniques are mapped  
-- Naming conventions  
-- Folder structure  
-- Best practices for ATT&CK alignment  
 
 ## Detection Rules
 
