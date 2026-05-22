@@ -3,6 +3,8 @@
 Maintained by **[secwexen](https://github.com/secwexen)**.  
 Source code, issue tracking, and discussions are available in the main repository: **https://github.com/secwexen/security-playbooks**
 
+Version: **[v1.0.1](https://github.com/secwexen/security-playbooks/releases/tag/v1.0.1)**
+
 This framework is intended exclusively for **authorized security validation**, **controlled research environments**, and **defensive analysis**.  
 Any use of this software against systems **without explicit written permission** is strictly prohibited and may violate local, national, or international laws.
 
