@@ -10,6 +10,16 @@ The project aims to bridge the gap between theoretical knowledge and real-world 
 
 By integrating attack simulations with detection engineering and incident response processes, the project allows users to move beyond theory and practice end-to-end security operations — from log ingestion and rule execution to investigation, enrichment, and response.
 
+## Who Is This For
+
+Security Playbooks is intended for cybersecurity professionals who want to practice, analyze, and understand real-world cyber threats in a structured and controlled environment.
+
+- **SOC Analysts** – Perform alert triage, log analysis, and incident investigation  
+- **Threat Hunters** – Conduct hypothesis-driven hunts and analyze adversary behavior  
+- **Blue Team Engineers** – Build, test, and optimize detection rules (Sigma, YARA, Suricata)  
+- **Cybersecurity Professionals** – Gain hands-on experience and develop practical expertise  
+- **Red Teamers (Lab Use Only)** – Emulate adversary techniques in controlled, isolated environments
+
 ## Features
 
 - **Detection Rules** – Ready-to-use Sigma, YARA, and Suricata rules for threat detection  
