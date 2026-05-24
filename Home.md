@@ -18,25 +18,6 @@ By integrating attack simulations with detection engineering and incident respon
 - **Log Analysis Examples** – Sample logs, outputs, and visual artifacts  
 - **Documentation & Tools** – Quick Start guides, architecture docs, and helper scripts
 
-## Getting Started
-
-Security Playbooks is designed for:
-
-- SOC Analysts  
-- Threat Hunters  
-- Incident Responders  
-- Detection Engineers  
-- Cybersecurity Students  
-- Red/Blue/Purple Teamers  
-
-To begin:
-
-1. Clone the repository  
-2. Explore the `playbooks/`, `detection-rules/`, and `labs/` directories  
-3. Follow the guides in this Wiki for deeper understanding  
-
-Each folder includes its own README for quick navigation.
-
 ## Detection Rules
 
 This section includes detailed guidance for writing and contributing:
