@@ -2,13 +2,11 @@
 
 ## About
 
-Security Playbooks is an open-source, educational, and portfolio-focused repository designed for cybersecurity professionals.
+**Security Playbooks is an open-source, educational, and portfolio-focused repository designed for cybersecurity professionals.**
 
 It focuses on delivering realistic, MITRE ATT&CK–aligned attack scenarios, detection engineering content, and hands-on labs to help users build practical skills in threat hunting, incident response, and adversary simulation within controlled environments.
 
 The project aims to bridge the gap between theoretical knowledge and real-world security operations by providing structured, reproducible, and practical cybersecurity workflows.
-
-By integrating attack simulations with detection engineering and incident response processes, the project allows users to move beyond theory and practice end-to-end security operations — from log ingestion and rule execution to investigation, enrichment, and response.
 
 ## Who Is This For
 
