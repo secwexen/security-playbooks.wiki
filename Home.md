@@ -26,12 +26,50 @@ Security Playbooks is intended for cybersecurity professionals who want to pract
 - **Log Analysis Examples** – Sample logs, outputs, and visual artifacts  
 - **Documentation & Tools** – Quick Start guides, architecture docs, and helper scripts 
 
+## Installation
+
+### Supported Operating Systems
+
+- Linux (primary, recommended)  
+- Windows (WSL2 recommended)  
+- macOS (Docker or native Python supported)
+
+### Requirements
+
+- Python 3.11+  
+- Docker  
+- YAML-based configuration system  
+- JSON data structures  
+- Sigma, YARA, Suricata, KQL rule formats  
+- Bash / Make (for automation)
+
+## Quick Start
+
+```bash
+# Clone repository
+git clone https://github.com/secwexen/security-playbooks.git
+cd security-playbooks
+
+# Create virtual environment
+python -m venv venv
+source venv/bin/activate  # Linux/Mac
+venv\Scripts\activate     # Windows
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Install dev dependencies
+pip install -r dev-requirements.txt
+```
+
+For full details, refer to the [Quick Start](https://github.com/secwexen/security-playbooks/blob/main/docs/getting-started/quickstart.md) file.
+
 ## License
 
 Copyright © 2026 secwexen.
 
 This project is licensed under the **MIT License**.  
-See the [LICENSE](LICENSE) file for full details.
+See the [LICENSE](https://github.com/secwexen/security-playbooks/blob/main/LICENSE) file for full details.
 
 ## Contribution Guide
 
