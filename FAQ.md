@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-This document provides answers to the most frequently asked questions about **Security Playbooks**.
+This document provides answers to the most frequently asked questions about Security Playbooks.
 
 ## 1. What is Security Playbooks?
 
