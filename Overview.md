@@ -2,61 +2,10 @@
 
 **Security Playbooks** is a comprehensive collection of cybersecurity playbooks, MITRE ATT&CK–aligned attack scenarios, detection rules, threat‑hunting workflows, and incident‑response labs designed for SOC analysts, detection engineers, threat hunters, and cybersecurity learners.
 
-This documentation provides an overview of the project structure, usage guidelines, and the purpose of each component within the repository.
+The project provides structured, reproducible, and practical security content that helps defenders understand adversary behavior, validate detections, and improve incident response capabilities in controlled and authorized environments.
 
-## Purpose of the Project
+Security Playbooks combines offensive simulation with defensive validation by offering realistic attack scenarios, detection engineering resources, and investigation playbooks that map directly to real-world tactics, techniques, and procedures (TTPs). Every scenario is designed to support blue-team operations while encouraging safe, ethical, and legally authorized security testing.
 
-Security Playbooks aims to:
+Whether you are building detection rules, performing threat hunts, validating SIEM and EDR alerts, or improving SOC workflows, this repository provides practical examples that can be adapted to enterprise environments, security labs, and educational exercises.
 
-- Provide structured, repeatable security playbooks  
-- Support MITRE ATT&CK–based analysis and detection  
-- Offer high‑quality Sigma, YARA, and Suricata rules  
-- Enable hands‑on threat‑hunting and IR practice  
-- Serve as a reference for detection engineering workflows  
-
-The repository is designed to be both educational and operational, supporting real‑world SOC environments as well as training labs.
-
-Each directory includes its own README for easier navigation.
-
-## Key Components
-
-### Playbooks
-
-Step‑by‑step workflows for detection, investigation, and response.  
-Each playbook includes:
-
-- MITRE ATT&CK mappings  
-- Required data sources  
-- Hunting queries  
-- Validation steps  
-
-### Detection Rules
-
-A curated set of:
-
-- Sigma rules  
-- YARA signatures  
-- Suricata IDS rules  
-
-All rules include descriptions, references, and ATT&CK technique IDs.
-
-### Labs
-
-Hands‑on exercises covering:
-
-- Log analysis  
-- Malware behavior  
-- Lateral movement  
-- Persistence detection  
-- Incident response workflows  
-
-## Who Is This For?
-
-Security Playbooks is ideal for:
-
-- SOC Analysts  
-- Threat Hunters  
-- Incident Responders  
-- Detection Engineers  
-- Cybersecurity Students  
-- Blue/Red/Purple Teamers
+The repository is continuously expanded with new attack scenarios, detection content, and practical security workflows to help security strengthen defensive capabilities and improve operational readiness.
