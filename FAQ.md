@@ -53,4 +53,4 @@ Security Playbooks supports multiple detection rule formats to accommodate diffe
 - YARA Rules – Malware and file-based detection signatures
 - Suricata Rules – Network-based intrusion detection rules for IDS/IPS systems
 
-All rules are mapped to MITRE ATT&CK techniques for standardized threat coverage. Rules are stored in the [Detection Rules](detection-rules/) directory and can be integrated with your existing security infrastructure.
+All rules are mapped to MITRE ATT&CK techniques for standardized threat coverage. Rules are stored in the [Detection Rules](https://github.com/secwexen/security-playbooks/blob/main/docs/faq.md) directory and can be integrated with your existing security infrastructure.
