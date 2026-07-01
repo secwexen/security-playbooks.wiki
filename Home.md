@@ -36,7 +36,7 @@ Security Playbooks is intended for cybersecurity professionals who want to pract
 
 ### Requirements
 
-- Python 3.11+  
+- Python 3.10+  
 - Docker  
 - YAML-based configuration system  
 - JSON data structures  
