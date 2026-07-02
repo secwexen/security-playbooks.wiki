@@ -33,19 +33,16 @@ Copyright © 2026 secwexen.
 This project is licensed under the **MIT License**.  
 See the [LICENSE](https://github.com/secwexen/security-playbooks/blob/main/LICENSE) file for full details.
 
-## Contribution Guide
+## Contributing
 
-We welcome high‑quality contributions.
+Contributions and suggestions are welcome!
 
-Before contributing:
+- Fork the repository and create a feature or fix branch (e.g. `feature/your-feature`, `fix/bug-name`, `docs/update-readme`, `chore/dependency-update`).
+- Make your changes and update the relevant documentation, playbooks, or detection rules as needed.
+- Use clear commit messages (e.g. Conventional Commits: feat:, fix:, docs:, refactor:).
+- Open a pull request referencing related issues/discussion when possible.
+- All PRs must pass CI checks before merging.
 
-1. Read the [CONTRIBUTING.md](https://github.com/secwexen/security-playbooks/blob/main/CONTRIBUTING.md) file  
-2. Open an issue to discuss your idea  
-3. Follow the project’s structure and standards  
+Please open an issue before submitting major changes or new features.
 
-Accepted contributions include:
-
-- New playbooks  
-- Detection rules  
-- Lab scenarios  
-- Documentation improvements  
+See [CONTRIBUTING](https://github.com/secwexen/security-playbooks/blob/main/CONTRIBUTING.md) for detailed contribution guidelines.
