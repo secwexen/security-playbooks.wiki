@@ -1,9 +1,9 @@
-**Copyright © 2026 secwexen. security-playbooks is licensed under the MIT License.**
+Copyright © 2026 secwexen. security-playbooks is licensed under the MIT License.
 
-Maintained by **[secwexen](https://github.com/secwexen)**.  
-GitHub Repository **[Source Code](https://github.com/secwexen/security-playbooks)**
+Maintained by [secwexen](https://github.com/secwexen)  
+GitHub Repository [Source Code](https://github.com/secwexen/security-playbooks)
 
-Version: **[v0.1.0](https://github.com/secwexen/security-playbooks/releases/tag/v0.1.0)**
+Version: [v0.1.0](https://github.com/secwexen/security-playbooks/releases/tag/v0.1.0)
 
 This framework is intended exclusively for **authorized security validation**, **controlled research environments**, and **defensive analysis**.  
 Any use of this software against systems **without explicit written permission** is strictly prohibited and may violate local, national, or international laws.
