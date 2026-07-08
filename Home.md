@@ -1,3 +1,4 @@
+
 # Security Playbooks
 
 ## About
@@ -10,21 +11,42 @@ The project aims to bridge the gap between theoretical knowledge and real-world 
 
 ## Who Is This For
 
-Security Playbooks is intended for cybersecurity professionals who want to practice, analyze, and understand real-world cyber threats in a structured and controlled environment.
+Security Playbooks is intended for:
 
-- **SOC Analysts** – Perform alert triage, log analysis, and incident investigation  
-- **Threat Hunters** – Conduct hypothesis-driven hunts and analyze adversary behavior  
-- **Blue Team Engineers** – Build, test, and optimize detection rules (Sigma, YARA, Suricata)  
-- **Cybersecurity professionals** – Gain hands-on experience and develop practical expertise  
-- **Red Teamers (Lab Use Only)** – Emulate adversary techniques in controlled, isolated environments
+- **SOC Analysts** – Alert investigation, log analysis, and incident triage
+- **Threat Hunters** – Hypothesis-driven hunting and adversary behavior analysis
+- **Blue Team Engineers** – Detection development, testing, and optimization
+- **Cybersecurity Professionals** – Practical security skill development
+- **Red Teamers (Lab Use Only)** – Authorized adversary simulation and validation
 
-## Features
+## Repository Sections
 
-- **Detection Rules** – Ready-to-use Sigma, YARA, and Suricata rules for threat detection  
-- **Attack Scenarios** – MITRE ATT&CK–based simulations (phishing, malware, lateral movement)  
-- **Hands-on Labs** – Practical exercises with PoC scripts for controlled environments  
-- **Log Analysis Examples** – Sample logs, outputs, and visual artifacts  
-- **Documentation & Tools** – Quick Start guides, architecture docs, and helper scripts
+| Section | Description |
+|---------|-------------|
+| Detection Rules | Sigma, YARA, and Suricata detection content |
+| Playbooks | Incident response and security operation procedures |
+| Validation | Detection testing and verification workflows |
+| Labs | Controlled security exercises and datasets |
+| IOC | Threat indicators and intelligence data |
+| Integrations | SIEM and security platform integrations |
+| Documentation | Architecture, guides, and references |
+
+## Quick Links
+
+- [Getting Started](https://github.com/secwexen/security-playbooks/wiki/Getting Started)
+- [Architecture](https://github.com/secwexen/security-playbooks/wiki/Architecture)
+- [FAQ](https://github.com/secwexen/security-playbooks/wiki/FAQ)
+
+## Responsible Usage
+
+Security Playbooks is intended only for:
+
+- Authorized security testing
+- Controlled research environments
+- Defensive analysis
+- Cybersecurity education
+
+Unauthorized use against systems without explicit permission is prohibited.
 
 ## License
 
