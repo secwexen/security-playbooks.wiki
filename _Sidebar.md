@@ -5,6 +5,7 @@
 - Overview
 - Getting Started
 - Architecture
+- Quick Start
 
 ## Appendices
 
