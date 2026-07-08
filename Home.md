@@ -1,4 +1,3 @@
-
 # Security Playbooks
 
 ## About
@@ -33,8 +32,8 @@ Security Playbooks is intended for:
 
 ## Quick Links
 
-- [Getting Started](https://github.com/secwexen/security-playbooks/wiki/Getting Started)
-- [Architecture](https://github.com/secwexen/security-playbooks/wiki/Architecture)
+- [Getting Started](https://github.com/secwexen/security-playbooks/wiki/Getting Started)  
+- [Architecture](https://github.com/secwexen/security-playbooks/wiki/Architecture)  
 - [FAQ](https://github.com/secwexen/security-playbooks/wiki/FAQ)
 
 ## Responsible Usage
