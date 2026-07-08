@@ -34,6 +34,7 @@ Security Playbooks is intended for:
 
 - [Getting Started](https://github.com/secwexen/security-playbooks/wiki/Getting-Started)  
 - [Architecture](https://github.com/secwexen/security-playbooks/wiki/Architecture)  
+- [Quick Start](https://github.com/secwexen/security-playbooks/wiki/Quick-Start)  
 - [FAQ](https://github.com/secwexen/security-playbooks/wiki/FAQ)
 
 ## Responsible Usage
