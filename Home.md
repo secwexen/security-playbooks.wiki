@@ -10,8 +10,6 @@ The project aims to bridge the gap between theoretical knowledge and real-world 
 
 ## Who Is This For
 
-Security Playbooks is intended for:
-
 - **SOC Analysts** – Alert investigation, log analysis, and incident triage
 - **Threat Hunters** – Hypothesis-driven hunting and adversary behavior analysis
 - **Blue Team Engineers** – Detection development, testing, and optimization
