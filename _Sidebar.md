@@ -6,6 +6,7 @@
 - Getting Started
 - Architecture
 - Quick Start
+- Installation
 
 ## Appendices
 
