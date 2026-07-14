@@ -52,7 +52,7 @@ source venv/bin/activate  # Linux/Mac
 venv\Scripts\activate     # Windows
 ```
 
-### 4. # Install dependencies
+### 4. Install dependencies
 
 ```bash
 pip install -r requirements.txt
