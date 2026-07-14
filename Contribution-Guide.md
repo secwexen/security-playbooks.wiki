@@ -44,7 +44,7 @@ cd security-playbooks
 git checkout -b feature/your-feature-name
 ```
 
-### 3. Set up a local development environment:
+### 3. Set up a local development environment
 
 ```bash
 python -m venv venv
