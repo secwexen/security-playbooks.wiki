@@ -73,7 +73,7 @@ pip install -r requirements-dev.txt
 - Include MITRE ATT&CK technique IDs  
 - Add clear descriptions and references  
 - Test rules on sample logs if possible  
-- Follow Sigma/YARA/Suricata syntax standards  
+- Follow Sigma, YARA, and Suricata syntax standards  
 
 ### Documentation
 
