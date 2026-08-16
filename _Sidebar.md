@@ -3,7 +3,6 @@
 ## Main Content
 
 - Overview
-- Getting Started
 - Architecture
 - Quick Start
 - Installation
