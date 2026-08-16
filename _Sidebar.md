@@ -3,6 +3,7 @@
 ## Main Content
 
 - Overview
+- Getting Started
 - Architecture
 - Quick Start
 - Installation
@@ -11,5 +12,4 @@
 
 - FAQ
 - External References
-- Contribution Guide
 - License and Legal Information
